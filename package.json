@@ -1,0 +1,34 @@
+{
+  "name": "codex-bridge",
+  "version": "1.0.0",
+  "description": "HTTP bridge for driving OpenAI Codex app-server from AI agents",
+  "main": "server.js",
+  "bin": {
+    "codex-bridge": "./cli.js",
+    "codex-bridge-server": "./server.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "codex",
+    "openai",
+    "claude",
+    "agent",
+    "bridge",
+    "orchestration",
+    "ai",
+    "multi-agent"
+  ],
+  "author": "Phil Britton",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/philbritton/codex-bridge.git"
+  },
+  "homepage": "https://github.com/philbritton/codex-bridge#readme",
+  "engines": {
+    "node": ">=18"
+  }
+}
